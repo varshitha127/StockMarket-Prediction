@@ -1,0 +1,4 @@
+Timestamp,Symbol,Open,High,Low,Close,Volume,News_Score,Social_Score,Prediction,Movement,Confidence,Horizon_Days
+2026-04-19T09:11:35.958698,INFY.NS,1500.0,1520.0,1490.0,1510.0,1000000.0,0.1,-0.05,0,Decline,0.7024,1
+2026-04-19T18:27:56.959277,HDFCBANK.NS,150.0,245.0,120.0,88.0,65.0,0.46,0.5,1,Rise,0.7708,1
+2026-04-19T18:59:26.265512,TCS.NS,152.0,168.0,145.0,24.0,95.0,0.15,0.16,0,Decline,0.9336,1

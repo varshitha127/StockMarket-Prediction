@@ -1,0 +1,22 @@
+.dashboard-actions {
+  margin-top: 0.5rem;
+}
+
+.panel-title {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+.train-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.train-note {
+  font-size: 0.85rem;
+  color: #64748b;
+}
